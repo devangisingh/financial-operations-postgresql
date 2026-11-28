@@ -4,7 +4,7 @@ An end-to-end PostgreSQL project for a B2B SaaS company. Messy source files go i
 
 ## Why I built this
 
-I first did this analysis in Python ([financial-operations-analytics](https://github.com/devangisingh/financial-operations-analytics)). Most analyst roles I'm applying for put SQL first, so I rebuilt it from scratch in PostgreSQL, this time starting from the kind of messy exports you actually get from a CRM and a billing system. Cleaning that data, proving it reconciles, and then answering business questions on top of it is most of what I did with test data in my performance analytics work at L&T. Here I'm doing it for a finance team instead of a lab.
+I first did this analysis in Python, in a separate project. Most analyst roles I'm applying for put SQL first, so I rebuilt it from scratch in PostgreSQL, this time starting from the kind of messy exports you actually get from a CRM and a billing system. Cleaning that data, proving it reconciles, and then answering business questions on top of it is most of what I did with test data in my performance analytics work at L&T. Here I'm doing it for a finance team instead of a lab.
 
 ## The business questions
 
@@ -240,7 +240,7 @@ financial-operations-postgresql/
 ```
 
 ## About the data
-The data is synthetic: 5,000 customers of a fictional SaaS company, 2020 to 2024. The clean version comes from my Python project ([financial-operations-analytics](https://github.com/devangisingh/financial-operations-analytics)). `scripts/make_raw_data.py` documents exactly how it was turned into realistic messy exports, and the data tests prove the SQL cleaning recovers the original totals to the cent. Patterns such as "no churn after month 24" are properties of the simulation.
+The data is synthetic: 5,000 customers of a fictional SaaS company, 2020 to 2024. The clean version comes from my earlier Python version of this project. `scripts/make_raw_data.py` documents exactly how it was turned into realistic messy exports, and the data tests prove the SQL cleaning recovers the original totals to the cent. Patterns such as "no churn after month 24" are properties of the simulation.
 
 ## Credits
 The business brief comes from the Financial Operations Analytics capstone in Dr. Ashok Kumar Sharma's data analytics course.
