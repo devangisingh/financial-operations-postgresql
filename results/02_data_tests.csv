@@ -1,0 +1,13 @@
+test_name,expected,actual,passed
+2024 revenue matches ledger,12809468.76,12809468.76,t
+At most one payment per customer per month,0,0,t
+Churned customers match control total,656,656,t
+Completed payment count matches control total,135218,135218,t
+Customer count matches finance control total,5000,5000,t
+Every raw customer row is either loaded or rejected with a reason,5070,5070,t
+Every raw transaction is either loaded or rejected with a reason,138772,138772,t
+First payment falls on signup date for every customer,5000,5000,t
+Imputed MRR equals plan list price,0,0,t
+No payment after churn date,0,0,t
+No payment before signup,0,0,t
+Revenue matches ledger to the cent,35834169.55,35834169.55,t

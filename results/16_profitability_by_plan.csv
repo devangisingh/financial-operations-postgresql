@@ -1,0 +1,5 @@
+plan,customers,revenue,gross_profit,acquisition_cost,contribution,contribution_margin,share_unprofitable,median_payback_months
+Enterprise,531,13739327,10558785,752200,9806585,0.7138,0.0226,0.8
+Business,1240,13661159,9912994,1817700,8095294,0.5926,0.0927,2.2
+Professional,1444,6021945,3672467,2049700,1622767,0.2695,0.2694,6.7
+Basic,1785,2411738,501614,2541000,-2039386,-0.8456,0.7894,51

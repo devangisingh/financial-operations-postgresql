@@ -1,0 +1,19 @@
+source,issue,rows_affected,example
+customers,Churn date placeholder (NULL / N/A text),883,
+customers,Customer id not upper-case or has spaces,144, CUST_000079  
+customers,Exact duplicate rows,40,
+customers,MRR missing or stored with symbols,2013,$149.00
+customers,NPS stored as text N/A,57,
+customers,Non-standard country label,486,CA | DE | GB | U.S.A. | US | United Kingdom | United States
+customers,Non-standard plan label,323, Basic |  Business |  Enterprise |  Professional | BASIC | BUSINESS | ENTERPRISE | PROFESSIONAL | basic | business | enterprise | professional
+customers,Non-standard segment label,499, Small Business | ENTERPRISE | MID-MARKET | Mid Market | SMB | STARTUP | Small Biz | enterprise  | midmarket | small business | start-up
+customers,Same customer appears with different versions,30,
+customers,Signup date not in ISO format (YYYY-MM-DD),1521,"Apr 01, 2020"
+customers,Usage score missing,56,
+transactions,Amount stored with $ or thousands separator,20409,"$1,000.32"
+transactions,Date not in ISO format,27588,01/01/2020
+transactions,Exact duplicate rows (batch loaded twice),1501,
+transactions,Failed payment attempts,2028,
+transactions,Inconsistent status / currency casing,13705,
+transactions,Non-standard payment method label,10949,Bank Transfer (ACH) | CC | CreditCard | Pay Pal | WIRE TRANSFER | ach | credit card | paypal | wire
+transactions,Payments from an unknown customer,25,TEST_ACCOUNT

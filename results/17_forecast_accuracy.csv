@@ -1,0 +1,4 @@
+method,mape_pct,bias_pct,worst_month_error_pct,months_tested
+Trend (24-month linear),0.55,0.23,1.60,36
+Driver-based (customers x ARPA),0.62,0.02,1.86,36
+Naive (last month repeated),12.80,-12.80,24.54,36

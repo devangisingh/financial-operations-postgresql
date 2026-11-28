@@ -1,0 +1,17 @@
+area,metric,value
+Revenue,Revenue 2024,"$12,809,469"
+Revenue,Revenue growth 2024,28.3%
+Revenue,ARR run-rate (Dec 2024),"$14,164,507"
+Revenue,"Net revenue retention, 12 months (Dec 2024)",95.1%
+Customers,Active customers (Dec 2024),4348
+Customers,Average monthly logo churn 2024,0.39%
+Customers,Median logo retention at 24 months,83.3%
+Churn,Churn events after month 24,0
+Churn,Risk model ROC AUC (out-of-time test),0.8253
+Churn,"Expected MRR lost to churn, H1 2025","$22,574"
+Forecast,Revenue forecast 2025 (trend),"$15,673,590"
+Forecast,Backtest error (MAPE),0.55%
+Profit,Basic plan lifetime contribution,"-$2,039,386"
+Profit,Basic customers who never repay CAC,79%
+Pricing,Large teams (50+ seats) on low plans,283
+Pricing,MRR uplift if moved to Business plan,"$85,850"

@@ -1,0 +1,8 @@
+rfm_segment,customers,share_customers,lifetime_revenue,share_revenue,avg_months_billed,recommended_action
+Champions,992,0.1984,20542822.00,0.5733,47.6,"Protect: executive sponsor, early access, renewal planning"
+Loyal,1050,0.2100,8315978.23,0.2321,37.9,"Expand: seat or plan upgrades, annual prepay offers"
+Growing,1439,0.2878,4201098.84,0.1172,22.8,Deepen usage: onboarding of extra teams and features
+Lost,473,0.0946,1549680.86,0.0432,13.1,Suppress from paid campaigns
+New / low spend,863,0.1726,589478.11,0.0165,7.6,Onboard: usage milestones in the first 90 days
+Recently lost,169,0.0338,534135.58,0.0149,13.9,"Exit survey, low-cost win-back email"
+"Recently lost, high value",14,0.0028,100975.93,0.0028,16.1,Win back: personal outreach within 90 days

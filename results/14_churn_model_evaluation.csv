@@ -1,0 +1,9 @@
+metric,value
+ROC AUC (scoring table),0.8253
+"ROC AUC (usage band only, baseline)",0.6225
+Test customers (active 2024-06-30),3905
+Churned in H2 2024,80
+Base churn rate,0.0205
+Lift in top decile,3.50
+Share of churners in top 20%,0.5625
+Predicted churners (sum of scores),83.4

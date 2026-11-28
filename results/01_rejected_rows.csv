@@ -1,0 +1,6 @@
+entity,reason,rows
+customers,exact duplicate row,40
+customers,older version superseded,30
+transactions,payment not completed (Failed),2028
+transactions,duplicate row (batch loaded twice),1501
+transactions,unknown customer (test or orphan),25

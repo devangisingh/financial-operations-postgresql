@@ -1,0 +1,37 @@
+method,month,forecast
+Driver-based (customers x ARPA),2025-01-01,1197366.55
+Driver-based (customers x ARPA),2025-02-01,1216914.99
+Driver-based (customers x ARPA),2025-03-01,1236430.17
+Driver-based (customers x ARPA),2025-04-01,1255912.14
+Driver-based (customers x ARPA),2025-05-01,1275360.95
+Driver-based (customers x ARPA),2025-06-01,1294776.66
+Driver-based (customers x ARPA),2025-07-01,1314159.33
+Driver-based (customers x ARPA),2025-08-01,1333509.01
+Driver-based (customers x ARPA),2025-09-01,1352825.75
+Driver-based (customers x ARPA),2025-10-01,1372109.62
+Driver-based (customers x ARPA),2025-11-01,1391360.67
+Driver-based (customers x ARPA),2025-12-01,1410578.96
+Naive (last month repeated),2025-01-01,1180375.56
+Naive (last month repeated),2025-02-01,1180375.56
+Naive (last month repeated),2025-03-01,1180375.56
+Naive (last month repeated),2025-04-01,1180375.56
+Naive (last month repeated),2025-05-01,1180375.56
+Naive (last month repeated),2025-06-01,1180375.56
+Naive (last month repeated),2025-07-01,1180375.56
+Naive (last month repeated),2025-08-01,1180375.56
+Naive (last month repeated),2025-09-01,1180375.56
+Naive (last month repeated),2025-10-01,1180375.56
+Naive (last month repeated),2025-11-01,1180375.56
+Naive (last month repeated),2025-12-01,1180375.56
+Trend (24-month linear),2025-01-01,1197245.17
+Trend (24-month linear),2025-02-01,1217042.86
+Trend (24-month linear),2025-03-01,1236840.55
+Trend (24-month linear),2025-04-01,1256638.25
+Trend (24-month linear),2025-05-01,1276435.94
+Trend (24-month linear),2025-06-01,1296233.63
+Trend (24-month linear),2025-07-01,1316031.33
+Trend (24-month linear),2025-08-01,1335829.02
+Trend (24-month linear),2025-09-01,1355626.71
+Trend (24-month linear),2025-10-01,1375424.41
+Trend (24-month linear),2025-11-01,1395222.10
+Trend (24-month linear),2025-12-01,1415019.79
